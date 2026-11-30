@@ -25,10 +25,4 @@ $EM_CONF[$_EXTKEY] = [
         ],
         'suggests' => [],
     ],
-    'autoload' => [
-        'psr-4' => [
-            'DeepL\\' => 'vendor/deeplcom/deepl-php/src',
-            'Http\\Discovery\\' => 'vendor/php-http/discovery/src',
-        ],
-    ],
 ];
