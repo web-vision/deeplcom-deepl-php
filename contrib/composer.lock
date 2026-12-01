@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "de818524d261253189c87c56a67613af",
+    "content-hash": "35cc2b13a8b4b57f09ea7a1d1da5a1f5",
     "packages": [
         {
             "name": "deeplcom/deepl-php",
