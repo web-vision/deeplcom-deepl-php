@@ -67,7 +67,8 @@
 			"version": "1.21.1-dev"
 		},
 		"branch-alias": {
-			"dev-main": "1.x.x-dev"
+			"dev-main": "1.x.x-dev",
+			"1.x-dev": "1.21.x-dev"
 		}
 	},
 	"require": {

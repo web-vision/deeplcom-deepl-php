@@ -68,7 +68,7 @@ Prerequisites:
 
 ```shell
 echo '>> Prepare release pull-request' ; \
-  RELEASE_BRANCH='main' ; \
+  RELEASE_BRANCH='1' ; \
   RELEASE_VERSION="1.21.0"
   DEV_VERSION="1.21.1"
   git checkout main && \
