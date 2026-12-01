@@ -32,7 +32,7 @@ Install with your flavour:
 We prefer composer installation:
 
 ```bash
-composer require 'web-vision/deeplcom-deepl-php':'1.*.*@dev'
+composer require 'web-vision/deeplcom-deepl-php':'2.*.*@dev'
 ```
 
 ## Set `deeplcom/deepl-php` version
@@ -43,7 +43,7 @@ composer require 'web-vision/deeplcom-deepl-php':'1.*.*@dev'
 > and used in classic mode instances.
 
 ```bash
-PACKAGE_VERSION='1.21.0' ; \
+PACKAGE_VERSION='2.0.0' ; \
   composer require "deeplcom/deepl-php:${PACKAGE_VERSION}" && \
   composer require -d contrib "deeplcom/deepl-php:${PACKAGE_VERSION}" && \
   composer config "extra"."typo3/cms"."version" "${PACKAGE_VERSION}-dev" && \
@@ -69,8 +69,8 @@ Prerequisites:
 ```shell
 echo '>> Prepare release pull-request' ; \
   RELEASE_BRANCH='main' ; \
-  RELEASE_VERSION="1.21.0"
-  DEV_VERSION="1.21.1"
+  RELEASE_VERSION="2.0.0"
+  DEV_VERSION="2.0.1"
   git checkout main && \
   git fetch --all && \
   git pull --rebase && \
