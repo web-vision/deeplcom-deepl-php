@@ -12,8 +12,10 @@ Security updates are provided for the following versions. Versions marked
 unsupported no longer receive security fixes; please upgrade before
 reporting an issue against them.
 
+
 | Version | Supported          | End of Support |
 |---------|--------------------|----------------|
+| 2.x | :white_check_mark: | 2029-06-30     |
 | 1.x     | :white_check_mark: | 2029-06-30     |
 
 ## Reporting a Vulnerability
