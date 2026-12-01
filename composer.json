@@ -64,7 +64,7 @@
 					"deeplcom/deepl-php": "contrib/Libraries"
 				}
 			},
-			"version": "2.0.0-dev"
+			"version": "2.0.0"
 		},
 		"branch-alias": {
 			"dev-main": "2.x-dev",
