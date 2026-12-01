@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "35cc2b13a8b4b57f09ea7a1d1da5a1f5",
+    "content-hash": "5a2fceed85b4778d3d6cc52c657d2b27",
     "packages": [
         {
             "name": "deeplcom/deepl-php",
-            "version": "v1.20.0",
+            "version": "v1.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DeepL/deepl-php.git",
-                "reference": "c092b9a4817aaaa0b625dda6ddff0c786e7c8233"
+                "reference": "119bcdf81a20ba1d2dc0f91fe3b373cb21fe68d6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DeepL/deepl-php/zipball/c092b9a4817aaaa0b625dda6ddff0c786e7c8233",
-                "reference": "c092b9a4817aaaa0b625dda6ddff0c786e7c8233",
+                "url": "https://api.github.com/repos/DeepL/deepl-php/zipball/119bcdf81a20ba1d2dc0f91fe3b373cb21fe68d6",
+                "reference": "119bcdf81a20ba1d2dc0f91fe3b373cb21fe68d6",
                 "shasum": ""
             },
             "require": {
@@ -65,10 +65,10 @@
             ],
             "support": {
                 "issues": "https://github.com/DeepL/deepl-php/issues",
-                "source": "https://github.com/DeepL/deepl-php/tree/v1.20.0"
+                "source": "https://github.com/DeepL/deepl-php/tree/v1.21.0"
             },
             "abandoned": "deepl/deepl-php",
-            "time": "2026-08-11T20:10:01+00:00"
+            "time": "2026-11-02T11:35:00+00:00"
         },
         {
             "name": "php-http/discovery",
