@@ -64,17 +64,18 @@
 					"deeplcom/deepl-php": "contrib/Libraries"
 				}
 			},
-			"version": "1.21.1-dev"
+			"version": "2.0.0-dev"
 		},
 		"branch-alias": {
-			"dev-main": "1.x.x-dev"
+			"dev-main": "2.x-dev",
+			"2.x-dev": "2.0.x-dev"
 		}
 	},
 	"require": {
 		"php": "^8.1 || ^8.2 || ^8.3 || ^8.4 || ^8.5",
 		"ext-curl": "*",
 		"ext-json": "*",
-		"deeplcom/deepl-php": "1.21.0",
+		"deeplcom/deepl-php": "2.0.0",
 		"typo3/cms-backend": "^12.4.2 || ^13.4 || 14.2.0@dev || 14.3.*@dev",
 		"typo3/cms-core": "^12.4.2 || ^13.4 || 14.2.0@dev || 14.3.*@dev",
 		"typo3/cms-fluid": "^12.4.2 || ^13.4 || 14.2.0@dev || 14.3.*@dev"
